@@ -1,0 +1,24 @@
+{
+  "name": "devtinderbe",
+  "version": "1.0.0",
+  "description": "tinder for dev",
+  "main": "src/App.js",
+  
+  "scripts": {
+    "dev": "nodemon src/App.js"
+  },
+  "keywords": [
+    "node",
+    "js",
+    "javascript"
+  ],
+  "author": "pramod mane",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^8.0.0",
+    "bcrypt": "^5.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "cookie-parser": "^1.4.6"
+  }
+}
